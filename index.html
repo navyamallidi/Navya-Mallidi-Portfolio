@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navya Mallidi | Technical Trainer, DSA Educator & Developer</title>
+  <meta name="description" content="Personal portfolio of Navya Mallidi — Technical Trainer, DSA Educator, and Developer turning complex problems into simple learning experiences." />
+  <meta name="author" content="Navya Mallidi" />
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Navya Mallidi | Technical Trainer, DSA Educator & Developer" />
+  <meta property="og:description" content="Turning complex problems into simple learning experiences. Specializing in DSA, problem solving, and software development." />
+  <meta property="og:type" content="website" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Vanilla CSS Stylesheet -->
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- Ambient Frosted Glass Background Orbs (Orange & Blue) -->
+  <div class="ambient-glow-wrapper" aria-hidden="true">
+    <div class="ambient-orb orb-orange"></div>
+    <div class="ambient-orb orb-blue"></div>
+    <div class="ambient-orb orb-amber"></div>
+  </div>
+
+  <!-- =========================================================================
+       1. NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" id="nav-brand-logo" aria-label="Navya Mallidi Home">
+        <span class="logo-badge">&lt;/&gt;</span>
+        <div class="logo-text">
+          <span class="logo-title">Navya Mallidi</span>
+          <span class="logo-sub">DSA &middot; Tech Trainer</span>
+        </div>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link active" id="nav-link-home">Home</a>
+        <a href="#about" class="nav-link" id="nav-link-about">About</a>
+        <a href="#skills" class="nav-link" id="nav-link-skills">Skills</a>
+        <a href="#teaching" class="nav-link" id="nav-link-teaching">Teaching</a>
+        <a href="#projects" class="nav-link" id="nav-link-projects">Projects</a>
+        <a href="#dsa-topics" class="nav-link" id="nav-link-topics">Topics</a>
+        <a href="#experience" class="nav-link" id="nav-link-experience">Experience</a>
+        <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+      </nav>
+
+      <!-- Action Buttons (Theme Toggle & Resume) -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Light and Dark Theme" title="Toggle theme">
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="https://drive.google.com/file/d/1S3ce3oVoRY6m5Hid9Zb7SpEB7DT0pw0E/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="btn-header-resume">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Resume
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         2. HERO SECTION
+         ========================================================================= -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Content -->
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="tag-dot"></span>
+            <span>Teaching &times; Problem Solving &times; Tech &times; Dev</span>
+          </div>
+
+          <h1 class="hero-heading">
+            Hi, I'm Navya <span class="wave">👋</span>
+          </h1>
+
+          <div class="hero-title-badge">
+            Technical Trainer | DSA Educator | Developer
+          </div>
+
+          <div class="hero-statement">
+            "I teach people how to think, not just how to code."
+          </div>
+
+          <p class="hero-description">
+            I simplify complex programming concepts, help learners improve their problem-solving skills, and build technology that supports better learning experiences.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" id="btn-hero-explore">
+              Explore My Work
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="btn-hero-contact">
+              Contact Me
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials">
+            <span class="social-label">Connect:</span>
+            <a href="https://linkedin.com/in/navyamallidi" target="_blank" rel="noopener noreferrer" class="social-link" id="hero-social-linkedin" aria-label="LinkedIn Profile" title="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="https://github.com/navyamallidi" target="_blank" rel="noopener noreferrer" class="social-link" id="hero-social-github" aria-label="GitHub Profile" title="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </a>
+            <a href="mailto:mallidinavya635@gmail.com" class="social-link" id="hero-social-email" aria-label="Send Email" title="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Creative Hero Visual (Pure HTML/CSS Code & Tree Visualizer) -->
+        <div class="hero-visual-wrapper">
+          <!-- Clean Floating Badges -->
+          <div class="floating-badge badge-top-left">
+            <span>⚡</span> DSA Mastery
+          </div>
+          <div class="floating-badge badge-bottom-right">
+            <span>🐍</span> Python &middot; Java
+          </div>
+
+          <!-- Main Interactive Visual Card -->
+          <div class="hero-visual-card">
+            <div class="visual-header">
+              <div class="visual-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="visual-filename">DSA_Educator.solve()</span>
+              <span style="font-size: 0.75rem; font-family: 'Fira Code', monospace; color: var(--secondary); font-weight: 600;">Active</span>
+            </div>
+
+            <div class="visual-body">
+              <!-- Visual Binary Tree Representation -->
+              <div class="visual-tree-container" title="Interactive Tree Node Representation">
+                <div class="tree-level">
+                  <div class="tree-node active" title="Root Concept">Root</div>
+                </div>
+                <div class="tree-level">
+                  <div class="tree-node" title="Left Subtree: Observation">Left</div>
+                  <div class="tree-node" title="Right Subtree: Pattern">Right</div>
+                </div>
+                <div class="tree-level">
+                  <div class="tree-node" style="width: 28px; height: 28px; font-size: 0.7rem;">O(1)</div>
+                  <div class="tree-node" style="width: 28px; height: 28px; font-size: 0.7rem;">BFS</div>
+                  <div class="tree-node" style="width: 28px; height: 28px; font-size: 0.7rem;">DP</div>
+                  <div class="tree-node" style="width: 28px; height: 28px; font-size: 0.7rem;">DFS</div>
+                </div>
+              </div>
+
+              <!-- Mini Clean Code Snippet -->
+              <div class="visual-code-snippet">
+                <div><span class="code-comment">// Turning complexity into intuition</span></div>
+                <div><span class="code-keyword">function</span> <span class="code-fn">teachProblemSolving</span>(problem) {</div>
+                <div>&nbsp;&nbsp;<span class="code-keyword">const</span> pattern = <span class="code-fn">identifyPattern</span>(problem);</div>
+                <div>&nbsp;&nbsp;<span class="code-keyword">const</span> ds = <span class="code-fn">chooseDataStructure</span>(pattern);</div>
+                <div>&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-fn">optimizeAndEmpower</span>(ds);</div>
+                <div>}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. ABOUT SECTION
+         ========================================================================= -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">More Than Just Code</span>
+          <h2 class="section-title">My Professional Journey</h2>
+          <p class="section-subtitle">
+            A dedicated path focused on simplifying complex concepts, fostering deep problem-solving skills, and creating digital learning systems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Introduction & Highlights -->
+          <div class="about-intro-card reveal">
+            <h3>Bridging Theory & Practical Intuition</h3>
+            <p>
+              I am a passionate <strong>Technical Trainer and Developer</strong> who enjoys simplifying complex programming concepts and helping learners become confident problem solvers.
+            </p>
+            <p>
+              My work focuses on <strong>Data Structures & Algorithms</strong>, programming, problem solving, technical education, and building meaningful digital learning experiences that transform intimidation into mastery.
+            </p>
+            <p>
+              Whether breaking down recursion into visual trees or guiding students through graph traversals and dynamic programming, my goal is to nurture independent thinkers who can dissect any engineering problem with clarity.
+            </p>
+
+            <div class="about-highlights">
+              <span class="highlight-pill">✓ Technical Training</span>
+              <span class="highlight-pill">✓ Data Structures &amp; Algorithms</span>
+              <span class="highlight-pill">✓ Problem Solving</span>
+              <span class="highlight-pill">✓ Student Mentoring</span>
+              <span class="highlight-pill">✓ Software Development</span>
+              <span class="highlight-pill">✓ Web Development</span>
+              <span class="highlight-pill">✓ Building Learning Platforms</span>
+            </div>
+          </div>
+
+          <!-- Right: Professional Timeline -->
+          <div class="timeline reveal">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <h4 class="timeline-role">Technical Trainer &bull; FACE Prep</h4>
+                <p class="timeline-desc">Working since 2024 and trained over 6,000+ students in programming fundamentals, problem solving, and Data Structures &amp; Algorithms.</p>
+              </div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <h4 class="timeline-role">Developer &amp; Builder</h4>
+                <p class="timeline-desc">Building projects and exploring modern software development, web architectures, and full-stack implementations.</p>
+              </div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <h4 class="timeline-role">DSA Educator</h4>
+                <p class="timeline-desc">Creating structured learning approaches, visual problem breakdowns, and comprehensive coding practice experiences.</p>
+              </div>
+            </div>
+
+            <!-- Timeline Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <h4 class="timeline-role">Future Vision</h4>
+                <p class="timeline-desc">Building meaningful technology and learning platforms that help people globally become stronger problem solvers.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. SKILLS SECTION
+         ========================================================================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Skills &amp; Technologies</span>
+          <h2 class="section-title">My Tech Stack</h2>
+          <p class="section-subtitle">
+            Core programming languages, algorithmic foundations, web development tools, and platforms I work with.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- 1. Programming Languages -->
+          <div class="skill-category-card reveal" id="skill-card-languages">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">💻</div>
+              <h3 class="skill-cat-title">Programming Languages</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- 2. Data Structures & Algorithms -->
+          <div class="skill-category-card reveal" id="skill-card-dsa">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">🧠</div>
+              <h3 class="skill-cat-title">Data Structures &amp; Algorithms</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Arrays</span>
+              <span class="skill-tag">Strings</span>
+              <span class="skill-tag">Linked Lists</span>
+              <span class="skill-tag">Stacks</span>
+              <span class="skill-tag">Queues</span>
+              <span class="skill-tag">Trees</span>
+              <span class="skill-tag">Graphs</span>
+              <span class="skill-tag">Recursion</span>
+              <span class="skill-tag">Dynamic Programming</span>
+              <span class="skill-tag">Sliding Window</span>
+              <span class="skill-tag">Searching</span>
+              <span class="skill-tag">Sorting</span>
+              <span class="skill-tag">Bit Manipulation</span>
+            </div>
+          </div>
+
+          <!-- 3. Web Development -->
+          <div class="skill-category-card reveal" id="skill-card-web">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">🌐</div>
+              <h3 class="skill-cat-title">Web Development</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Firebase</span>
+              <span class="skill-tag">Supabase</span>
+            </div>
+          </div>
+
+          <!-- 4. Tools & Platforms -->
+          <div class="skill-category-card reveal" id="skill-card-tools">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">🛠️</div>
+              <h3 class="skill-cat-title">Tools &amp; Platforms</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">LeetCode</span>
+              <span class="skill-tag">HackerRank</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. TEACHING & IMPACT SECTION
+         ========================================================================= -->
+    <section class="section section-alt" id="teaching">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Impact &amp; Methodology</span>
+          <h2 class="section-title">Teaching. Simplifying. Empowering.</h2>
+          <p class="section-subtitle">
+            Cultivating problem-solving confidence through structured, pattern-based educational delivery.
+          </p>
+        </div>
+
+        <!-- Editable Statistic Cards -->
+        <div class="stats-grid">
+          <div class="stat-card reveal" id="stat-students">
+            <div class="stat-value" data-target="6000" data-suffix="+">6000+</div>
+            <div class="stat-label">Students Trained</div>
+          </div>
+          <div class="stat-card reveal" id="stat-sessions">
+            <div class="stat-value" data-target="200" data-suffix="+">200+</div>
+            <div class="stat-label">Training Sessions</div>
+          </div>
+          <div class="stat-card reveal" id="stat-topics">
+            <div class="stat-value" data-target="25" data-suffix="+">25+</div>
+            <div class="stat-label">Programming Topics</div>
+          </div>
+          <div class="stat-card reveal" id="stat-problems">
+            <div class="stat-value" data-target="1000" data-suffix="+">1000+</div>
+            <div class="stat-label">Coding Problems</div>
+          </div>
+        </div>
+
+        <!-- Teaching Philosophy Block -->
+        <div class="philosophy-card reveal" id="philosophy-box">
+          <div class="philosophy-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+            </svg>
+            Teaching Philosophy
+          </div>
+          <p class="philosophy-text">
+            "My goal is not just to help learners memorize solutions. I focus on helping them understand how to approach a problem, identify patterns, break down complexity, and build confidence in their own problem-solving ability."
+          </p>
+        </div>
+
+        <!-- Teaching Methodology Visual Flow -->
+        <div class="methodology-wrapper reveal">
+          <h3 class="methodology-heading">Teaching Methodology</h3>
+          <div class="process-flow">
+            <div class="process-step">
+              <div class="step-circle">1</div>
+              <div class="step-name">Concept</div>
+            </div>
+            <div class="process-connector"></div>
+
+            <div class="process-step">
+              <div class="step-circle">2</div>
+              <div class="step-name">Explanation</div>
+            </div>
+            <div class="process-connector"></div>
+
+            <div class="process-step">
+              <div class="step-circle">3</div>
+              <div class="step-name">Example</div>
+            </div>
+            <div class="process-connector"></div>
+
+            <div class="process-step">
+              <div class="step-circle">4</div>
+              <div class="step-name">Practice</div>
+            </div>
+            <div class="process-connector"></div>
+
+            <div class="process-step">
+              <div class="step-circle">5</div>
+              <div class="step-name">Problem Solving</div>
+            </div>
+            <div class="process-connector"></div>
+
+            <div class="process-step">
+              <div class="step-circle">6</div>
+              <div class="step-name">Reflection</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. FEATURED PROJECTS SECTION (Dynamically Rendered via JS)
+         ========================================================================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Portfolio</span>
+          <h2 class="section-title">Things I've Built</h2>
+          <p class="section-subtitle">
+            Learning platforms, structured practice tools, and software development projects.
+          </p>
+        </div>
+
+        <!-- Dynamic Projects Container -->
+        <div class="projects-grid" id="projects-container">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. FEATURED DSA TOPICS GRID ("What I Teach")
+         ========================================================================= -->
+    <section class="section section-alt" id="dsa-topics">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Curriculum Topics</span>
+          <h2 class="section-title">What I Teach</h2>
+          <p class="section-subtitle">
+            Comprehensive breakdown of fundamental and advanced Data Structures &amp; Algorithms.
+          </p>
+        </div>
+
+        <div class="topics-grid">
+          <!-- 1. Arrays -->
+          <div class="topic-card reveal" id="topic-arrays">
+            <div class="topic-header">
+              <h3 class="topic-title">Arrays</h3>
+              <span class="topic-icon">📊</span>
+            </div>
+            <p class="topic-desc">Contiguous memory, two-pointer techniques, prefix sums, and element manipulation.</p>
+            <div class="topic-meta"><span>Foundational</span> <span>O(1) Access</span></div>
+          </div>
+
+          <!-- 2. Strings -->
+          <div class="topic-card reveal" id="topic-strings">
+            <div class="topic-header">
+              <h3 class="topic-title">Strings</h3>
+              <span class="topic-icon">🔤</span>
+            </div>
+            <p class="topic-desc">Character encoding, palindromes, anagrams, substring matching, and parsing patterns.</p>
+            <div class="topic-meta"><span>Foundational</span> <span>Two Pointers</span></div>
+          </div>
+
+          <!-- 3. Linked Lists -->
+          <div class="topic-card reveal" id="topic-linkedlists">
+            <div class="topic-header">
+              <h3 class="topic-title">Linked Lists</h3>
+              <span class="topic-icon">🔗</span>
+            </div>
+            <p class="topic-desc">Singly, doubly, and circular linked structures, pointer manipulation, and cycle detection.</p>
+            <div class="topic-meta"><span>Pointers</span> <span>Fast &amp; Slow</span></div>
+          </div>
+
+          <!-- 4. Stack -->
+          <div class="topic-card reveal" id="topic-stack">
+            <div class="topic-header">
+              <h3 class="topic-title">Stack</h3>
+              <span class="topic-icon">📚</span>
+            </div>
+            <p class="topic-desc">LIFO order, expression evaluation, monotonic stacks, and parentheses matching.</p>
+            <div class="topic-meta"><span>LIFO</span> <span>Monotonic</span></div>
+          </div>
+
+          <!-- 5. Queue -->
+          <div class="topic-card reveal" id="topic-queue">
+            <div class="topic-header">
+              <h3 class="topic-title">Queue</h3>
+              <span class="topic-icon">🚶</span>
+            </div>
+            <p class="topic-desc">FIFO pipelines, circular buffers, priority queues, and sliding window maximums.</p>
+            <div class="topic-meta"><span>FIFO</span> <span>BFS Buffer</span></div>
+          </div>
+
+          <!-- 6. Recursion -->
+          <div class="topic-card reveal" id="topic-recursion">
+            <div class="topic-header">
+              <h3 class="topic-title">Recursion</h3>
+              <span class="topic-icon">🔄</span>
+            </div>
+            <p class="topic-desc">Base cases, call stack visualization, divide-and-conquer, and backtracking trees.</p>
+            <div class="topic-meta"><span>Call Stack</span> <span>Backtracking</span></div>
+          </div>
+
+          <!-- 7. Trees -->
+          <div class="topic-card reveal" id="topic-trees">
+            <div class="topic-header">
+              <h3 class="topic-title">Trees</h3>
+              <span class="topic-icon">🌲</span>
+            </div>
+            <p class="topic-desc">Master hierarchical data, binary search trees, and tree traversals (in/pre/post/level order).</p>
+            <div class="topic-meta"><span>Hierarchical</span> <span>BST &amp; AVL</span></div>
+          </div>
+
+          <!-- 8. Graphs -->
+          <div class="topic-card reveal" id="topic-graphs">
+            <div class="topic-header">
+              <h3 class="topic-title">Graphs</h3>
+              <span class="topic-icon">🕸️</span>
+            </div>
+            <p class="topic-desc">Learn how to represent relationships, traverse networks, and solve connectivity problems using BFS and DFS.</p>
+            <div class="topic-meta"><span>Networks</span> <span>BFS &amp; DFS</span></div>
+          </div>
+
+          <!-- 9. Dynamic Programming -->
+          <div class="topic-card reveal" id="topic-dp">
+            <div class="topic-header">
+              <h3 class="topic-title">Dynamic Programming</h3>
+              <span class="topic-icon">⚡</span>
+            </div>
+            <p class="topic-desc">Overlapping subproblems, optimal substructure, memoization, and bottom-up tabulation.</p>
+            <div class="topic-meta"><span>Optimization</span> <span>Memoization</span></div>
+          </div>
+
+          <!-- 10. Sliding Window -->
+          <div class="topic-card reveal" id="topic-slidingwindow">
+            <div class="topic-header">
+              <h3 class="topic-title">Sliding Window</h3>
+              <span class="topic-icon">🪟</span>
+            </div>
+            <p class="topic-desc">Fixed &amp; dynamic window optimization to reduce nested loops from O(n²) to O(n).</p>
+            <div class="topic-meta"><span>O(n) Pattern</span> <span>Subarrays</span></div>
+          </div>
+
+          <!-- 11. Searching & Sorting -->
+          <div class="topic-card reveal" id="topic-searchsort">
+            <div class="topic-header">
+              <h3 class="topic-title">Searching &amp; Sorting</h3>
+              <span class="topic-icon">🔍</span>
+            </div>
+            <p class="topic-desc">Binary search variants, merge sort, quick sort, heap sort, and search space reduction.</p>
+            <div class="topic-meta"><span>Divide &amp; Conquer</span> <span>O(log n)</span></div>
+          </div>
+
+          <!-- 12. Bit Manipulation -->
+          <div class="topic-card reveal" id="topic-bitmanipulation">
+            <div class="topic-header">
+              <h3 class="topic-title">Bit Manipulation</h3>
+              <span class="topic-icon">🔢</span>
+            </div>
+            <p class="topic-desc">Binary arithmetic, XOR tricks, bitmasks, bit shifting, and constant-space optimization.</p>
+            <div class="topic-meta"><span>Bitwise</span> <span>Constant Space</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         10. EXPERIENCE SECTION
+         ========================================================================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Timeline</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">
+            Hands-on technical instruction, mentoring, and software engineering.
+          </p>
+        </div>
+
+        <div class="exp-container">
+          <div class="exp-card reveal" id="exp-trainer-card">
+            <div class="exp-header">
+              <div class="exp-role-info">
+                <h3>Technical Trainer &amp; DSA Educator</h3>
+                <div class="exp-company">FACE Prep (Focus Academy for Career Enhancement)</div>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-duration">2024 &ndash; Present</span>
+                <div class="exp-location">India &middot; Full-Time / On-Site &amp; Hybrid</div>
+              </div>
+            </div>
+
+            <div class="exp-responsibilities-title">Key Responsibilities &amp; Contributions:</div>
+            <ul class="exp-list">
+              <li class="exp-list-item">
+                <span class="exp-bullet">&bull;</span>
+                <span>Trained over <strong>6,000+ students</strong> across engineering colleges in core programming languages (Python, Java, C++, JavaScript) and Data Structures &amp; Algorithms.</span>
+              </li>
+              <li class="exp-list-item">
+                <span class="exp-bullet">&bull;</span>
+                <span>Conducting intensive campus placement training batches, interactive live coding sessions, and competitive programming workshops.</span>
+              </li>
+              <li class="exp-list-item">
+                <span class="exp-bullet">&bull;</span>
+                <span>Designing structured hands-on coding exercises, company-specific test cases (TCS, Infosys, Cognizant, Wipro, Accenture, Amazon), and diagnostic assessments.</span>
+              </li>
+              <li class="exp-list-item">
+                <span class="exp-bullet">&bull;</span>
+                <span>Creating problem-solving assessments to evaluate student progress and pinpoint algorithmic bottlenecks.</span>
+              </li>
+              <li class="exp-list-item">
+                <span class="exp-bullet">&bull;</span>
+                <span>Mentoring students one-on-one and in cohorts, fostering confident algorithmic thinking and time/space complexity optimization.</span>
+              </li>
+              <li class="exp-list-item">
+                <span class="exp-bullet">&bull;</span>
+                <span>Preparing structured learning materials, visual cheat sheets, and pattern recognition guides.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         11. INTERACTIVE TERMINAL SECTION
+         ========================================================================= -->
+    <section class="section section-alt" id="terminal-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Interactive Shell</span>
+          <h2 class="section-title">Terminal Profile</h2>
+          <p class="section-subtitle">
+            An interactive console view into my background, interests, and current builds.
+          </p>
+        </div>
+
+        <div class="terminal-wrapper reveal" id="interactive-terminal">
+          <div class="terminal-header">
+            <div class="visual-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title">navya@portfolio:~</div>
+            <div style="font-size: 0.75rem; color: #4ade80;">bash</div>
+          </div>
+
+          <div class="terminal-body" id="terminal-content">
+            <!-- Animated Typing Content loaded by script.js -->
+          </div>
+
+          <!-- Interactive Input Line -->
+          <div style="padding: 0 1.75rem 1.25rem 1.75rem;">
+            <div class="term-interactive-line">
+              <span style="color: var(--term-prompt); font-family: monospace; font-size: 0.875rem;">navya@portfolio:~$</span>
+              <input type="text" class="term-input" id="terminal-cmd-input" placeholder="Type a command (e.g. help, skills, contact, quote, clear)..." autocomplete="off" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         12. RESUME SECTION (CTA)
+         ========================================================================= -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="resume-cta-card reveal">
+          <span class="section-eyebrow">Credentials &amp; Resume</span>
+          <h2 class="resume-cta-title">Want to Know More?</h2>
+          <p class="resume-cta-desc">
+            Access my complete resume or explore a quick summary of my technical background, mentoring impact at FACE Prep, and engineering experience.
+          </p>
+          <div class="resume-actions">
+            <a href="https://drive.google.com/file/d/1S3ce3oVoRY6m5Hid9Zb7SpEB7DT0pw0E/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btn-download-resume">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              View / Open Resume
+            </a>
+            <button class="btn btn-secondary" id="btn-quick-resume">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              View Quick Summary
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         13. CONTACT SECTION
+         ========================================================================= -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Whether you want to discuss technology, education, problem solving, or collaborate on an interesting project, feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Channels -->
+          <div class="contact-info-card reveal">
+            <h3>Start a Conversation</h3>
+            <p>
+              I am always excited to discuss curriculum design, mentoring opportunities, technology stacks, or creative software solutions.
+            </p>
+
+            <div class="contact-channels">
+              <!-- Email -->
+              <a href="mailto:mallidinavya635@gmail.com" class="contact-item" id="contact-link-email">
+                <div class="contact-item-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted);">Email</div>
+                  <div class="contact-item-text">mallidinavya635@gmail.com</div>
+                </div>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com/in/navyamallidi" target="_blank" rel="noopener noreferrer" class="contact-item" id="contact-link-linkedin">
+                <div class="contact-item-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted);">LinkedIn</div>
+                  <div class="contact-item-text">linkedin.com/in/navyamallidi</div>
+                </div>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/navyamallidi" target="_blank" rel="noopener noreferrer" class="contact-item" id="contact-link-github">
+                <div class="contact-item-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted);">GitHub</div>
+                  <div class="contact-item-text">github.com/navyamallidi</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="contact-form-card reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="form-name" class="form-label">Your Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="e.g. Jane Doe" required />
+                <div class="form-error" id="error-name">Please enter your name.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address</label>
+                <input type="email" id="form-email" class="form-input" placeholder="e.g. jane@example.com" required />
+                <div class="form-error" id="error-email">Please enter a valid email address.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject" class="form-label">Subject</label>
+                <input type="text" id="form-subject" class="form-input" placeholder="e.g. Technical Training / Project Collaboration" required />
+                <div class="form-error" id="error-subject">Please enter a subject.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message</label>
+                <textarea id="form-message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+                <div class="form-error" id="error-message">Message must be at least 15 characters.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;" id="btn-submit-contact">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                Send Message
+              </button>
+
+              <div class="form-status" id="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       14. FOOTER
+       ========================================================================= -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h4>Navya Mallidi</h4>
+          <div class="footer-tagline">Technical Trainer | DSA Educator | Developer</div>
+          <p class="footer-bio">
+            Turning complex problems into simple learning experiences through algorithmic reasoning and software craftsmanship.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-nav-list">
+            <li><a href="#hero" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#skills" class="footer-link">Skills</a></li>
+            <li><a href="#teaching" class="footer-link">Teaching &amp; Impact</a></li>
+            <li><a href="#projects" class="footer-link">Projects</a></li>
+            <li><a href="#experience" class="footer-link">Experience</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Social Connections</div>
+          <ul class="footer-social-list">
+            <li><a href="https://linkedin.com/in/navyamallidi" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+            <li><a href="https://github.com/navyamallidi" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a></li>
+            <li><a href="mailto:mallidinavya635@gmail.com" class="footer-link">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          &copy; 2026 Navya Mallidi. Built with curiosity and code.
+        </div>
+        <div style="font-size: 0.8125rem; color: var(--text-muted);">
+          Pure HTML5 &middot; CSS3 &middot; Vanilla JavaScript
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Floating Button -->
+  <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll to top" title="Back to Top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- =========================================================================
+       15. QUICK RESUME / PROJECT MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-window">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-title">Modal Title</h3>
+        <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Dynamic modal content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript -->
+  <script src="/script.js"></script>
+</body>
+</html>
